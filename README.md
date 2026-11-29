@@ -6,7 +6,7 @@
 
 <!-- AUTO:BADGES:START -->
 ![language: C++](./assets/badges/language.svg)
-![Programmers: 26 solved](./assets/badges/programmers.svg)
+![Programmers: 27 solved](./assets/badges/programmers.svg)
 ![Baekjoon: 4 solved](./assets/badges/baekjoon.svg)
 ![auto push: BaekjoonHub](./assets/badges/auto-push.svg)
 <!-- AUTO:BADGES:END -->
@@ -21,14 +21,14 @@
 
 | 플랫폼 | 세부 | 합계 |
 |:---:|:---|:---:|
-| 프로그래머스 | Lv. 0 (1) · Lv. 1 (10) · Lv. 2 (14) · Lv. 3 (1) | **26** |
+| 프로그래머스 | Lv. 0 (1) · Lv. 1 (11) · Lv. 2 (14) · Lv. 3 (1) | **27** |
 | 백준 | Silver (4) | **4** |
 | 직접 풀이 | - | **4** |
 
 ## 📝 문제 목록
 
 <details>
-<summary><b>🟦 프로그래머스 (26문제)</b></summary>
+<summary><b>🟦 프로그래머스 (27문제)</b></summary>
 
 | 난이도 | 번호 | 문제 | 풀이 |
 |:---:|:---:|:---|:---:|
@@ -39,6 +39,7 @@
 | Lv. 1 | 42840 | [모의고사](https://school.programmers.co.kr/learn/courses/30/lessons/42840) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/42840.%E2%80%85%EB%AA%A8%EC%9D%98%EA%B3%A0%EC%82%AC) |
 | Lv. 1 | 42889 | [실패율](https://school.programmers.co.kr/learn/courses/30/lessons/42889) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/42889.%E2%80%85%EC%8B%A4%ED%8C%A8%EC%9C%A8) |
 | Lv. 1 | 64061 | [크레인 인형뽑기 게임](https://school.programmers.co.kr/learn/courses/30/lessons/64061) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/64061.%E2%80%85%ED%81%AC%EB%A0%88%EC%9D%B8%E2%80%85%EC%9D%B8%ED%98%95%EB%BD%91%EA%B8%B0%E2%80%85%EA%B2%8C%EC%9E%84) |
+| Lv. 1 | 67256 | [[카카오 인턴] 키패드 누르기](https://school.programmers.co.kr/learn/courses/30/lessons/67256) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/67256.%E2%80%85%EF%BC%BB%EC%B9%B4%EC%B9%B4%EC%98%A4%E2%80%85%EC%9D%B8%ED%84%B4%EF%BC%BD%E2%80%85%ED%82%A4%ED%8C%A8%EB%93%9C%E2%80%85%EB%88%84%EB%A5%B4%EA%B8%B0) |
 | Lv. 1 | 68644 | [두 개 뽑아서 더하기](https://school.programmers.co.kr/learn/courses/30/lessons/68644) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/68644.%E2%80%85%EB%91%90%E2%80%85%EA%B0%9C%E2%80%85%EB%BD%91%EC%95%84%EC%84%9C%E2%80%85%EB%8D%94%ED%95%98%EA%B8%B0) |
 | Lv. 1 | 159994 | [카드 뭉치](https://school.programmers.co.kr/learn/courses/30/lessons/159994) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/159994.%E2%80%85%EC%B9%B4%EB%93%9C%E2%80%85%EB%AD%89%EC%B9%98) |
 | Lv. 1 | 172928 | [공원 산책](https://school.programmers.co.kr/learn/courses/30/lessons/172928) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/172928.%E2%80%85%EA%B3%B5%EC%9B%90%E2%80%85%EC%82%B0%EC%B1%85) |
