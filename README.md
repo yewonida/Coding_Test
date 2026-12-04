@@ -67,11 +67,11 @@
 
 | 난이도 | 번호 | 문제 | 풀이 |
 |:---:|:---:|:---|:---:|
-| Silver IV | 1764 | [듣보잡](https://acmicpc.net/problem/1764) | [C++](./C%2B%2B17/%EB%B0%B1%EC%A4%80/Silver/1764.%E2%80%85%EB%93%A3%EB%B3%B4%EC%9E%A1) |
-| Silver III | 2606 | [바이러스](https://acmicpc.net/problem/2606) | [C++](./C%2B%2B17/%EB%B0%B1%EC%A4%80/Silver/2606.%E2%80%85%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4) |
-| Silver II | 1260 | [DFS와 BFS](https://acmicpc.net/problem/1260) | [C++](./C%2B%2B17/%EB%B0%B1%EC%A4%80/Silver/1260.%E2%80%85DFS%EC%99%80%E2%80%85BFS) |
-| Silver II | 11724 | [연결 요소의 개수](https://acmicpc.net/problem/11724) | [C++](./C%2B%2B17/%EB%B0%B1%EC%A4%80/Silver/11724.%E2%80%85%EC%97%B0%EA%B2%B0%E2%80%85%EC%9A%94%EC%86%8C%EC%9D%98%E2%80%85%EA%B0%9C%EC%88%98) |
-| Silver I | 2667 | [단지번호붙이기](https://acmicpc.net/problem/2667) | [C++](./C%2B%2B17/%EB%B0%B1%EC%A4%80/Silver/2667.%E2%80%85%EB%8B%A8%EC%A7%80%EB%B2%88%ED%98%B8%EB%B6%99%EC%9D%B4%EA%B8%B0) |
+| Silver IV | 1764 | [듣보잡](https://acmicpc.net/problem/1764) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1764.%E2%80%85%EB%93%A3%EB%B3%B4%EC%9E%A1) |
+| Silver III | 2606 | [바이러스](https://acmicpc.net/problem/2606) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/2606.%E2%80%85%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4) |
+| Silver II | 1260 | [DFS와 BFS](https://acmicpc.net/problem/1260) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1260.%E2%80%85DFS%EC%99%80%E2%80%85BFS) |
+| Silver II | 11724 | [연결 요소의 개수](https://acmicpc.net/problem/11724) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/11724.%E2%80%85%EC%97%B0%EA%B2%B0%E2%80%85%EC%9A%94%EC%86%8C%EC%9D%98%E2%80%85%EA%B0%9C%EC%88%98) |
+| Silver I | 2667 | [단지번호붙이기](https://acmicpc.net/problem/2667) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/2667.%E2%80%85%EB%8B%A8%EC%A7%80%EB%B2%88%ED%98%B8%EB%B6%99%EC%9D%B4%EA%B8%B0) |
 
 </details>
 
