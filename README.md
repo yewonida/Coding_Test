@@ -5,9 +5,9 @@
 **매일 조금씩, 꾸준히 푸는 알고리즘 문제 기록장**
 
 <!-- AUTO:BADGES:START -->
-![language: C++](./assets/badges/language.svg)
-![Programmers: 27 solved](./assets/badges/programmers.svg)
-![Baekjoon: 5 solved](./assets/badges/baekjoon.svg)
+![language: C++ · JavaScript](./assets/badges/language.svg)
+![Programmers: 28 solved](./assets/badges/programmers.svg)
+![Baekjoon: 6 solved](./assets/badges/baekjoon.svg)
 ![auto push: BaekjoonHub](./assets/badges/auto-push.svg)
 <!-- AUTO:BADGES:END -->
 
@@ -21,20 +21,21 @@
 
 | 플랫폼 | 세부 | 합계 |
 |:---:|:---|:---:|
-| 프로그래머스 | Lv. 0 (1) · Lv. 1 (11) · Lv. 2 (14) · Lv. 3 (1) | **27** |
-| 백준 | Silver (5) | **5** |
+| 프로그래머스 | Lv. 0 (1) · Lv. 1 (12) · Lv. 2 (14) · Lv. 3 (1) | **28** |
+| 백준 | Silver (6) | **6** |
 | 직접 풀이 | - | **4** |
 
 ## 📝 문제 목록
 
 <details>
-<summary><b>🟦 프로그래머스 (27문제)</b></summary>
+<summary><b>🟦 프로그래머스 (28문제)</b></summary>
 
 | 난이도 | 번호 | 문제 | 풀이 |
 |:---:|:---:|:---|:---:|
 | Lv. 0 | 120866 | [안전지대](https://school.programmers.co.kr/learn/courses/30/lessons/120866?language=cpp) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/0/120866.%E2%80%85%EC%95%88%EC%A0%84%EC%A7%80%EB%8C%80) |
 | Lv. 1 | 1845 | [폰켓몬](https://school.programmers.co.kr/learn/courses/30/lessons/1845) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/1845.%E2%80%85%ED%8F%B0%EC%BC%93%EB%AA%AC) |
 | Lv. 1 | 12906 | [같은 숫자는 싫어](https://school.programmers.co.kr/learn/courses/30/lessons/12906) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/12906.%E2%80%85%EA%B0%99%EC%9D%80%E2%80%85%EC%88%AB%EC%9E%90%EB%8A%94%E2%80%85%EC%8B%AB%EC%96%B4) |
+| Lv. 1 | 12910 | [나누어 떨어지는 숫자 배열](https://school.programmers.co.kr/learn/courses/30/lessons/12910) | [JavaScript](./JavaScript/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/12910.%E2%80%85%EB%82%98%EB%88%84%EC%96%B4%E2%80%85%EB%96%A8%EC%96%B4%EC%A7%80%EB%8A%94%E2%80%85%EC%88%AB%EC%9E%90%E2%80%85%EB%B0%B0%EC%97%B4) |
 | Lv. 1 | 42576 | [완주하지 못한 선수](https://school.programmers.co.kr/learn/courses/30/lessons/42576) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/42576.%E2%80%85%EC%99%84%EC%A3%BC%ED%95%98%EC%A7%80%E2%80%85%EB%AA%BB%ED%95%9C%E2%80%85%EC%84%A0%EC%88%98) |
 | Lv. 1 | 42840 | [모의고사](https://school.programmers.co.kr/learn/courses/30/lessons/42840) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/42840.%E2%80%85%EB%AA%A8%EC%9D%98%EA%B3%A0%EC%82%AC) |
 | Lv. 1 | 42889 | [실패율](https://school.programmers.co.kr/learn/courses/30/lessons/42889) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/42889.%E2%80%85%EC%8B%A4%ED%8C%A8%EC%9C%A8) |
@@ -63,12 +64,13 @@
 </details>
 
 <details>
-<summary><b>🟨 백준 (5문제)</b></summary>
+<summary><b>🟨 백준 (6문제)</b></summary>
 
 | 난이도 | 번호 | 문제 | 풀이 |
 |:---:|:---:|:---|:---:|
 | Silver IV | 1764 | [듣보잡](https://acmicpc.net/problem/1764) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1764.%E2%80%85%EB%93%A3%EB%B3%B4%EC%9E%A1) |
 | Silver III | 2606 | [바이러스](https://acmicpc.net/problem/2606) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/2606.%E2%80%85%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4) |
+| Silver III | 9095 | [1, 2, 3 더하기](https://acmicpc.net/problem/9095) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/9095.%E2%80%851%EF%BC%8C%E2%80%852%EF%BC%8C%E2%80%853%E2%80%85%EB%8D%94%ED%95%98%EA%B8%B0) |
 | Silver II | 1260 | [DFS와 BFS](https://acmicpc.net/problem/1260) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1260.%E2%80%85DFS%EC%99%80%E2%80%85BFS) |
 | Silver II | 11724 | [연결 요소의 개수](https://acmicpc.net/problem/11724) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/11724.%E2%80%85%EC%97%B0%EA%B2%B0%E2%80%85%EC%9A%94%EC%86%8C%EC%9D%98%E2%80%85%EA%B0%9C%EC%88%98) |
 | Silver I | 2667 | [단지번호붙이기](https://acmicpc.net/problem/2667) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/2667.%E2%80%85%EB%8B%A8%EC%A7%80%EB%B2%88%ED%98%B8%EB%B6%99%EC%9D%B4%EA%B8%B0) |
