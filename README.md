@@ -6,7 +6,7 @@
 
 <!-- AUTO:BADGES:START -->
 ![language: C++ · JavaScript](./assets/badges/language.svg)
-![Programmers: 30 solved](./assets/badges/programmers.svg)
+![Programmers: 31 solved](./assets/badges/programmers.svg)
 ![Baekjoon: 6 solved](./assets/badges/baekjoon.svg)
 ![auto push: BaekjoonHub](./assets/badges/auto-push.svg)
 <!-- AUTO:BADGES:END -->
@@ -21,14 +21,14 @@
 
 | 플랫폼 | 세부 | 합계 |
 |:---:|:---|:---:|
-| 프로그래머스 | Lv. 0 (1) · Lv. 1 (14) · Lv. 2 (14) · Lv. 3 (1) | **30** |
+| 프로그래머스 | Lv. 0 (1) · Lv. 1 (14) · Lv. 2 (15) · Lv. 3 (1) | **31** |
 | 백준 | Silver (6) | **6** |
 | 직접 풀이 | - | **4** |
 
 ## 📝 문제 목록
 
 <details>
-<summary><b>🟦 프로그래머스 (30문제)</b></summary>
+<summary><b>🟦 프로그래머스 (31문제)</b></summary>
 
 | 난이도 | 번호 | 문제 | 풀이 |
 |:---:|:---:|:---|:---:|
@@ -47,6 +47,7 @@
 | Lv. 1 | 159994 | [카드 뭉치](https://school.programmers.co.kr/learn/courses/30/lessons/159994) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/159994.%E2%80%85%EC%B9%B4%EB%93%9C%E2%80%85%EB%AD%89%EC%B9%98) |
 | Lv. 1 | 172928 | [공원 산책](https://school.programmers.co.kr/learn/courses/30/lessons/172928) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/172928.%E2%80%85%EA%B3%B5%EC%9B%90%E2%80%85%EC%82%B0%EC%B1%85) |
 | Lv. 1 | 388351 | [유연근무제](https://school.programmers.co.kr/learn/courses/30/lessons/388351) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/388351.%E2%80%85%EC%9C%A0%EC%97%B0%EA%B7%BC%EB%AC%B4%EC%A0%9C) |
+| Lv. 2 | 1844 | [게임 맵 최단거리](https://school.programmers.co.kr/learn/courses/30/lessons/1844) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/1844.%E2%80%85%EA%B2%8C%EC%9E%84%E2%80%85%EB%A7%B5%E2%80%85%EC%B5%9C%EB%8B%A8%EA%B1%B0%EB%A6%AC) |
 | Lv. 2 | 12900 | [2 x n 타일링](https://school.programmers.co.kr/learn/courses/30/lessons/12900) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/12900.%E2%80%852%E2%80%85x%E2%80%85n%E2%80%85%ED%83%80%EC%9D%BC%EB%A7%81) |
 | Lv. 2 | 12909 | [올바른 괄호](https://school.programmers.co.kr/learn/courses/30/lessons/12909?language=cpp) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/12909.%E2%80%85%EC%98%AC%EB%B0%94%EB%A5%B8%E2%80%85%EA%B4%84%ED%98%B8) |
 | Lv. 2 | 12913 | [땅따먹기](https://school.programmers.co.kr/learn/courses/30/lessons/12913) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/12913.%E2%80%85%EB%95%85%EB%94%B0%EB%A8%B9%EA%B8%B0) |
