@@ -7,7 +7,7 @@
 <!-- AUTO:BADGES:START -->
 ![language: C++ · JavaScript](./assets/badges/language.svg)
 ![Programmers: 31 solved](./assets/badges/programmers.svg)
-![Baekjoon: 6 solved](./assets/badges/baekjoon.svg)
+![Baekjoon: 7 solved](./assets/badges/baekjoon.svg)
 ![auto push: BaekjoonHub](./assets/badges/auto-push.svg)
 <!-- AUTO:BADGES:END -->
 
@@ -22,7 +22,7 @@
 | 플랫폼 | 세부 | 합계 |
 |:---:|:---|:---:|
 | 프로그래머스 | Lv. 0 (1) · Lv. 1 (14) · Lv. 2 (15) · Lv. 3 (1) | **31** |
-| 백준 | Silver (6) | **6** |
+| 백준 | Silver (7) | **7** |
 | 직접 풀이 | - | **4** |
 
 ## 📝 문제 목록
@@ -67,13 +67,14 @@
 </details>
 
 <details>
-<summary><b>🟨 백준 (6문제)</b></summary>
+<summary><b>🟨 백준 (7문제)</b></summary>
 
 | 난이도 | 번호 | 문제 | 풀이 |
 |:---:|:---:|:---|:---:|
 | Silver IV | 1764 | [듣보잡](https://acmicpc.net/problem/1764) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1764.%E2%80%85%EB%93%A3%EB%B3%B4%EC%9E%A1) |
 | Silver III | 2606 | [바이러스](https://acmicpc.net/problem/2606) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/2606.%E2%80%85%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4) |
 | Silver III | 9095 | [1, 2, 3 더하기](https://acmicpc.net/problem/9095) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/9095.%E2%80%851%EF%BC%8C%E2%80%852%EF%BC%8C%E2%80%853%E2%80%85%EB%8D%94%ED%95%98%EA%B8%B0) |
+| Silver II | 1012 | [유기농 배추](https://acmicpc.net/problem/1012) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1012.%E2%80%85%EC%9C%A0%EA%B8%B0%EB%86%8D%E2%80%85%EB%B0%B0%EC%B6%94) |
 | Silver II | 1260 | [DFS와 BFS](https://acmicpc.net/problem/1260) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/1260.%E2%80%85DFS%EC%99%80%E2%80%85BFS) |
 | Silver II | 11724 | [연결 요소의 개수](https://acmicpc.net/problem/11724) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/11724.%E2%80%85%EC%97%B0%EA%B2%B0%E2%80%85%EC%9A%94%EC%86%8C%EC%9D%98%E2%80%85%EA%B0%9C%EC%88%98) |
 | Silver I | 2667 | [단지번호붙이기](https://acmicpc.net/problem/2667) | [C++](./C%2B%2B/%EB%B0%B1%EC%A4%80/Silver/2667.%E2%80%85%EB%8B%A8%EC%A7%80%EB%B2%88%ED%98%B8%EB%B6%99%EC%9D%B4%EA%B8%B0) |
