@@ -6,7 +6,7 @@
 
 <!-- AUTO:BADGES:START -->
 ![language: C++ · JavaScript](./assets/badges/language.svg)
-![Programmers: 37 solved](./assets/badges/programmers.svg)
+![Programmers: 38 solved](./assets/badges/programmers.svg)
 ![Baekjoon: 7 solved](./assets/badges/baekjoon.svg)
 ![auto push: BaekjoonHub](./assets/badges/auto-push.svg)
 <!-- AUTO:BADGES:END -->
@@ -21,14 +21,14 @@
 
 | 플랫폼 | 세부 | 합계 |
 |:---:|:---|:---:|
-| 프로그래머스 | Lv. 0 (1) · Lv. 1 (17) · Lv. 2 (18) · Lv. 3 (1) | **37** |
+| 프로그래머스 | Lv. 0 (1) · Lv. 1 (17) · Lv. 2 (19) · Lv. 3 (1) | **38** |
 | 백준 | Silver (7) | **7** |
 | 직접 풀이 | - | **4** |
 
 ## 📝 문제 목록
 
 <details>
-<summary><b>🟦 프로그래머스 (37문제)</b></summary>
+<summary><b>🟦 프로그래머스 (38문제)</b></summary>
 
 | 난이도 | 번호 | 문제 | 풀이 |
 |:---:|:---:|:---|:---:|
@@ -64,6 +64,7 @@
 | Lv. 2 | 42746 | [가장 큰 수](https://school.programmers.co.kr/learn/courses/30/lessons/42746) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/42746.%E2%80%85%EA%B0%80%EC%9E%A5%E2%80%85%ED%81%B0%E2%80%85%EC%88%98) |
 | Lv. 2 | 42747 | [H-Index](https://school.programmers.co.kr/learn/courses/30/lessons/42747) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/42747.%E2%80%85H%EF%BC%8DIndex) |
 | Lv. 2 | 42842 | [카펫](https://school.programmers.co.kr/learn/courses/30/lessons/42842) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/42842.%E2%80%85%EC%B9%B4%ED%8E%AB) |
+| Lv. 2 | 42885 | [구명보트](https://school.programmers.co.kr/learn/courses/30/lessons/42885) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/42885.%E2%80%85%EA%B5%AC%EB%AA%85%EB%B3%B4%ED%8A%B8) |
 | Lv. 2 | 49994 | [방문 길이](https://school.programmers.co.kr/learn/courses/30/lessons/49994) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/49994.%E2%80%85%EB%B0%A9%EB%AC%B8%E2%80%85%EA%B8%B8%EC%9D%B4) |
 | Lv. 2 | 76502 | [괄호 회전하기](https://school.programmers.co.kr/learn/courses/30/lessons/76502) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/76502.%E2%80%85%EA%B4%84%ED%98%B8%E2%80%85%ED%9A%8C%EC%A0%84%ED%95%98%EA%B8%B0) |
 | Lv. 2 | 148653 | [마법의 엘리베이터](https://school.programmers.co.kr/learn/courses/30/lessons/148653) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/148653.%E2%80%85%EB%A7%88%EB%B2%95%EC%9D%98%E2%80%85%EC%97%98%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%84%B0) |
