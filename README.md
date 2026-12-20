@@ -6,7 +6,7 @@
 
 <!-- AUTO:BADGES:START -->
 ![language: C++ · JavaScript](./assets/badges/language.svg)
-![Programmers: 38 solved](./assets/badges/programmers.svg)
+![Programmers: 39 solved](./assets/badges/programmers.svg)
 ![Baekjoon: 7 solved](./assets/badges/baekjoon.svg)
 ![auto push: BaekjoonHub](./assets/badges/auto-push.svg)
 <!-- AUTO:BADGES:END -->
@@ -21,14 +21,14 @@
 
 | 플랫폼 | 세부 | 합계 |
 |:---:|:---|:---:|
-| 프로그래머스 | Lv. 0 (1) · Lv. 1 (17) · Lv. 2 (19) · Lv. 3 (1) | **38** |
+| 프로그래머스 | Lv. 0 (1) · Lv. 1 (18) · Lv. 2 (19) · Lv. 3 (1) | **39** |
 | 백준 | Silver (7) | **7** |
 | 직접 풀이 | - | **4** |
 
 ## 📝 문제 목록
 
 <details>
-<summary><b>🟦 프로그래머스 (38문제)</b></summary>
+<summary><b>🟦 프로그래머스 (39문제)</b></summary>
 
 | 난이도 | 번호 | 문제 | 풀이 |
 |:---:|:---:|:---|:---:|
@@ -40,6 +40,7 @@
 | Lv. 1 | 12916 | [문자열 내 p와 y의 개수](https://school.programmers.co.kr/learn/courses/30/lessons/12916) | [JavaScript](./JavaScript/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/12916.%E2%80%85%EB%AC%B8%EC%9E%90%EC%97%B4%E2%80%85%EB%82%B4%E2%80%85p%EC%99%80%E2%80%85y%EC%9D%98%E2%80%85%EA%B0%9C%EC%88%98) |
 | Lv. 1 | 42576 | [완주하지 못한 선수](https://school.programmers.co.kr/learn/courses/30/lessons/42576) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/42576.%E2%80%85%EC%99%84%EC%A3%BC%ED%95%98%EC%A7%80%E2%80%85%EB%AA%BB%ED%95%9C%E2%80%85%EC%84%A0%EC%88%98) |
 | Lv. 1 | 42840 | [모의고사](https://school.programmers.co.kr/learn/courses/30/lessons/42840) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/42840.%E2%80%85%EB%AA%A8%EC%9D%98%EA%B3%A0%EC%82%AC) |
+| Lv. 1 | 42840 | [모의고사](https://school.programmers.co.kr/learn/courses/30/lessons/42840) | [JavaScript](./JavaScript/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/42840.%E2%80%85%EB%AA%A8%EC%9D%98%EA%B3%A0%EC%82%AC) |
 | Lv. 1 | 42889 | [실패율](https://school.programmers.co.kr/learn/courses/30/lessons/42889) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/42889.%E2%80%85%EC%8B%A4%ED%8C%A8%EC%9C%A8) |
 | Lv. 1 | 64061 | [크레인 인형뽑기 게임](https://school.programmers.co.kr/learn/courses/30/lessons/64061) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/64061.%E2%80%85%ED%81%AC%EB%A0%88%EC%9D%B8%E2%80%85%EC%9D%B8%ED%98%95%EB%BD%91%EA%B8%B0%E2%80%85%EA%B2%8C%EC%9E%84) |
 | Lv. 1 | 64061 | [크레인 인형뽑기 게임](https://school.programmers.co.kr/learn/courses/30/lessons/64061) | [JavaScript](./JavaScript/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/1/64061.%E2%80%85%ED%81%AC%EB%A0%88%EC%9D%B8%E2%80%85%EC%9D%B8%ED%98%95%EB%BD%91%EA%B8%B0%E2%80%85%EA%B2%8C%EC%9E%84) |
