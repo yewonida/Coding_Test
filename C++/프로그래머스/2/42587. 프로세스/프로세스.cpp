@@ -1,36 +1,36 @@
 #include <string>
-#include <queue>
 #include <vector>
+#include <deque>
 
 using namespace std;
 
 int solution(vector<int> priorities, int location) {
     int answer = 0;
-    queue<pair<int, int>> q; 
-    priority_queue<int> pq; //얘는 최대값을 알려주는 그런... 
-    
+    deque<pair<int,int>> q;
     for(int i=0; i<priorities.size(); i++){
-        q.push({i,priorities[i]});
-        pq.push(priorities[i]);
+        q.push_back({i,priorities[i]});
     }
     
     while(!q.empty()){
+        bool check = true;
         auto front = q.front();
-        q.pop();
+        q.pop_front();
+        for(auto k : q){
+            if(k.second > front.second){
+                check = false;
+                break;
+            }
+        }
         
-        if(front.second < pq.top()){
-            q.push(front);
+        if(!check){
+            q.push_back(front);
         }
         else{
-            pq.pop();
             answer ++;
             if(front.first == location){
                 return answer;
             }
         }
     }
-    
-    
-    
     return answer;
 }
