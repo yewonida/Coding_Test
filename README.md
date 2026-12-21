@@ -6,7 +6,7 @@
 
 <!-- AUTO:BADGES:START -->
 ![language: C++ · JavaScript](./assets/badges/language.svg)
-![Programmers: 39 solved](./assets/badges/programmers.svg)
+![Programmers: 40 solved](./assets/badges/programmers.svg)
 ![Baekjoon: 7 solved](./assets/badges/baekjoon.svg)
 ![auto push: BaekjoonHub](./assets/badges/auto-push.svg)
 <!-- AUTO:BADGES:END -->
@@ -21,14 +21,14 @@
 
 | 플랫폼 | 세부 | 합계 |
 |:---:|:---|:---:|
-| 프로그래머스 | Lv. 0 (1) · Lv. 1 (18) · Lv. 2 (19) · Lv. 3 (1) | **39** |
+| 프로그래머스 | Lv. 0 (1) · Lv. 1 (18) · Lv. 2 (20) · Lv. 3 (1) | **40** |
 | 백준 | Silver (7) | **7** |
 | 직접 풀이 | - | **4** |
 
 ## 📝 문제 목록
 
 <details>
-<summary><b>🟦 프로그래머스 (39문제)</b></summary>
+<summary><b>🟦 프로그래머스 (40문제)</b></summary>
 
 | 난이도 | 번호 | 문제 | 풀이 |
 |:---:|:---:|:---|:---:|
@@ -62,6 +62,7 @@
 | Lv. 2 | 42584 | [주식가격](https://school.programmers.co.kr/learn/courses/30/lessons/42584) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/42584.%E2%80%85%EC%A3%BC%EC%8B%9D%EA%B0%80%EA%B2%A9) |
 | Lv. 2 | 42586 | [기능개발](https://school.programmers.co.kr/learn/courses/30/lessons/42586) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/42586.%E2%80%85%EA%B8%B0%EB%8A%A5%EA%B0%9C%EB%B0%9C) |
 | Lv. 2 | 42587 | [프로세스](https://school.programmers.co.kr/learn/courses/30/lessons/42587) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/42587.%E2%80%85%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4) |
+| Lv. 2 | 42626 | [더 맵게](https://school.programmers.co.kr/learn/courses/30/lessons/42626) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/42626.%E2%80%85%EB%8D%94%E2%80%85%EB%A7%B5%EA%B2%8C) |
 | Lv. 2 | 42746 | [가장 큰 수](https://school.programmers.co.kr/learn/courses/30/lessons/42746) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/42746.%E2%80%85%EA%B0%80%EC%9E%A5%E2%80%85%ED%81%B0%E2%80%85%EC%88%98) |
 | Lv. 2 | 42747 | [H-Index](https://school.programmers.co.kr/learn/courses/30/lessons/42747) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/42747.%E2%80%85H%EF%BC%8DIndex) |
 | Lv. 2 | 42842 | [카펫](https://school.programmers.co.kr/learn/courses/30/lessons/42842) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/42842.%E2%80%85%EC%B9%B4%ED%8E%AB) |
