@@ -6,7 +6,7 @@
 
 <!-- AUTO:BADGES:START -->
 ![language: C++ · JavaScript](./assets/badges/language.svg)
-![Programmers: 41 solved](./assets/badges/programmers.svg)
+![Programmers: 42 solved](./assets/badges/programmers.svg)
 ![Baekjoon: 7 solved](./assets/badges/baekjoon.svg)
 ![auto push: BaekjoonHub](./assets/badges/auto-push.svg)
 <!-- AUTO:BADGES:END -->
@@ -21,14 +21,14 @@
 
 | 플랫폼 | 세부 | 합계 |
 |:---:|:---|:---:|
-| 프로그래머스 | Lv. 0 (1) · Lv. 1 (19) · Lv. 2 (20) · Lv. 3 (1) | **41** |
+| 프로그래머스 | Lv. 0 (1) · Lv. 1 (19) · Lv. 2 (20) · Lv. 3 (2) | **42** |
 | 백준 | Silver (7) | **7** |
 | 직접 풀이 | - | **4** |
 
 ## 📝 문제 목록
 
 <details>
-<summary><b>🟦 프로그래머스 (41문제)</b></summary>
+<summary><b>🟦 프로그래머스 (42문제)</b></summary>
 
 | 난이도 | 번호 | 문제 | 풀이 |
 |:---:|:---:|:---|:---:|
@@ -73,6 +73,7 @@
 | Lv. 2 | 148653 | [마법의 엘리베이터](https://school.programmers.co.kr/learn/courses/30/lessons/148653) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/148653.%E2%80%85%EB%A7%88%EB%B2%95%EC%9D%98%E2%80%85%EC%97%98%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%84%B0) |
 | Lv. 2 | 389479 | [서버 증설 횟수](https://school.programmers.co.kr/learn/courses/30/lessons/389479) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/2/389479.%E2%80%85%EC%84%9C%EB%B2%84%E2%80%85%EC%A6%9D%EC%84%A4%E2%80%85%ED%9A%9F%EC%88%98) |
 | Lv. 3 | 43105 | [정수 삼각형](https://school.programmers.co.kr/learn/courses/30/lessons/43105) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/3/43105.%E2%80%85%EC%A0%95%EC%88%98%E2%80%85%EC%82%BC%EA%B0%81%ED%98%95) |
+| Lv. 3 | 43162 | [네트워크](https://school.programmers.co.kr/learn/courses/30/lessons/43162) | [C++](./C%2B%2B/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4/3/43162.%E2%80%85%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC) |
 
 </details>
 
